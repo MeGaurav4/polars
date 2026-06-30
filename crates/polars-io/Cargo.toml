@@ -25,6 +25,7 @@ async-trait = { workspace = true, optional = true }
 atoi_simd = { workspace = true, optional = true }
 blake3 = { workspace = true, optional = true }
 bytes = { workspace = true }
+crossbeam-channel = { workspace = true }
 chrono = { workspace = true, optional = true }
 chrono-tz = { workspace = true, optional = true }
 # kdn TODO CHECK
